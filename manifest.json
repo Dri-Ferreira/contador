@@ -1,12 +1,28 @@
 {
-    "name": "Meu Contador Digital",
+    "_comentario1": " Nome completo do aplicativo ",
+    "name": "Meu Contador Digital", 
+
+    "_comentario2": " Nome reduzido do  aplicativo ",
     "short_name": "Contador",
+
+
     "description": "Aplicativo simples de contagem",
+
+    "_comentario3": " breve descrição do aplicativo ",
     "start_url": "./index.html",
+
+    "_comentario4": " caminho para encontrar os outros arquivos do projeto  ",
     "scope": "./",
+
+    "_comentario5": " Define o modo de exibição ",
     "display": "standalone",
+
+    "_comentario6": "Cor e tema de exibição do app ",
     "background_color": "#ffffff",
     "theme_color": "#2563eb",
+
+
+    "_comentario7": "icones de diferente tamanhos para celular e tablete",
     "icons": [
         {
             "src": "icons/icon-192.png",

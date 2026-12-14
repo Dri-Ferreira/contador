@@ -3,8 +3,10 @@ const nomeCache = "contador-v1";
 const arquivos = [
     "./",
     "./index.html",
+    "./teste.html",
     "./style.css",
     "./script.js",
+    "./financeiro.js",
     "./manifest.json",
     "./icons/icon-192.png",
     "./icons/icon-512.png"
